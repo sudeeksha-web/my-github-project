@@ -1,1 +1,2 @@
 User 1 changed this line.
+User 2 changed this line differently.
